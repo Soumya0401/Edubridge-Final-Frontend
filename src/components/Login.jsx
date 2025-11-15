@@ -569,7 +569,7 @@ function Login() {
             // 🔄 CHANGE APPLIED HERE
             // This forces a full page reload to the dashboard,
             // which solves the problem in your App.jsx.
-            window.location.href = "/dashboard";
+            window.location.href = "/";
           }, 1000);
         }
       })
