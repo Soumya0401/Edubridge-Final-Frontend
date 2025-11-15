@@ -1,0 +1,32 @@
+{
+  "home": "Home",
+  "language": "Language",
+  "services": "Services",
+  "contact": "Contact",
+  "about": "About",
+  "search": "Search",
+  "login": "Login",
+  "brand": "EduBridge",
+
+  "banner_heading_part1": "Opening Doors to",
+  "banner_heading_part2": "Education for All!",
+  "banner_para1": "EduBridge is more than just a platform; it's a lifeline for children in need. Designed for the childrens of migratory laborers, daily wage workers, and underserved communities, EduBridge connects them to a nationwide network of government schools, NGOs, and learning centers offering free education and skill development.",
+  "banner_para2": "Through our centralized platform, we offer powerful tools for connection and growth. Teachers can create student groups, share learning materials, and track progress, while students and parents stay connected through real-time messaging and notifications.Our extensive library of free resources ensures that whether it's finding the right course or getting extra help, every child has the support they need to succeed.",
+  "banner_para3": "Empower a child, enrich a future—start the journey with EduBridge today!",
+  "email_placeholder": "Enter your email to get started",
+  "get_started_button": "Get Started",
+
+   
+  "about_title": "About EduBridge!",
+  "about_description": "EduBridge is a non-profit platform dedicated to ensuring that every child, especially those from migratory and underprivileged communities, has continuous and uninterrupted access to quality education. We connect students, parents, teachers, and volunteers to create a supportive learning ecosystem that overcomes geographical and economic barriers.",
+  "about_challenge_title": "The Challenge We Address",
+  "about_challenge_description": "The children of migratory laborers, daily wage workers, and other marginalized communities often face severe disruptions in their schooling. Frequent relocation means losing access to teachers, schools, and a consistent learning environment, creating a significant educational gap that can last a lifetime.",
+  "about_solution_title": "How EduBridge Helps",
+  "about_feature_1": "Continuous Learning: When a family moves, their children's education doesn't have to stop. EduBridge allows them to find new local teachers, schools, and NGOs, or continue learning remotely with their existing mentors.",
+  "about_feature_2": "Centralized Communication: Our platform simplifies interaction. Teachers can easily manage student groups, share materials, and track progress, while parents and students stay updated through direct messaging and notifications.",
+  "about_feature_3": "Access to Free Resources: We empower families by providing a searchable database of free resources, including government schools, community learning centers, and educational materials.",
+  "about_feature_4": "Support for Educators: We provide tools for teachers and volunteers to effectively manage their students, encouraging mentorship and fostering a passion for teaching.",
+  "about_vision_title": "Our Vision",
+  "about_vision_description": "We envision a future where technology ensures that no child is left behind. By promoting digital inclusion, we aim to create a world where every child has the opportunity to learn, grow, and achieve their full potential, regardless of their circumstances."
+}
+
